@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ตัวอย่างหน้าล็อกอิน</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'IBM Plex Sans Thai', system-ui, sans-serif; }
+  body {
+    min-height: 100vh; background: #EEF0F4; color: #14161A;
+    display: flex; align-items: center; justify-content: center; padding: 24px;
+  }
+  .card {
+    width: 100%; max-width: 380px; background: #fff; border-radius: 24px;
+    box-shadow: 0 20px 50px -20px rgba(20,22,26,.25); border: 1px solid #e2e8f0;
+    overflow: hidden;
+  }
+  .top { height: 6px; background: linear-gradient(90deg, #EE4D2D 0 33%, #FE2C55 33% 66%, #4B1FA6 66% 100%); }
+  .body { padding: 28px 26px 26px; }
+  .badges { display: flex; gap: 6px; margin-bottom: 14px; }
+  .badge { font-size: 11px; font-weight: 600; color: #fff; padding: 3px 9px; border-radius: 999px; }
+  h1 { font-size: 22px; font-weight: 700; letter-spacing: -.02em; line-height: 1.2; }
+  .sub { font-size: 13px; color: #64748b; margin-top: 6px; margin-bottom: 22px; }
+  label { font-size: 11px; color: #64748b; display: block; margin-bottom: 5px; }
+  .field { margin-bottom: 14px; }
+  input {
+    width: 100%; padding: 11px 12px; font-size: 14px; border-radius: 10px;
+    border: 1px solid #e2e8f0; outline: none; background: #fff; transition: box-shadow .15s, border-color .15s;
+  }
+  input:focus { border-color: #0E7C6B; box-shadow: 0 0 0 2px rgba(14,124,107,.25); }
+  .primary {
+    width: 100%; padding: 12px; margin-top: 4px; border: none; border-radius: 12px;
+    background: #0E7C6B; color: #fff; font-size: 15px; font-weight: 600; cursor: pointer;
+    transition: background .15s;
+  }
+  .primary:hover { background: #0b6858; }
+  .divider { display: flex; align-items: center; gap: 10px; margin: 18px 0; color: #94a3b8; font-size: 12px; }
+  .divider::before, .divider::after { content: ""; height: 1px; background: #e2e8f0; flex: 1; }
+  .google {
+    width: 100%; padding: 11px; border: 1px solid #e2e8f0; border-radius: 12px; background: #fff;
+    display: flex; align-items: center; justify-content: center; gap: 9px;
+    font-size: 14px; font-weight: 500; color: #334155; cursor: pointer; transition: background .15s;
+  }
+  .google:hover { background: #f8fafc; }
+  .g { width: 18px; height: 18px; }
+  .foot { text-align: center; font-size: 12px; color: #64748b; margin-top: 18px; }
+  .foot a { color: #0E7C6B; font-weight: 600; text-decoration: none; }
+  .note { text-align:center; font-size: 11px; color:#94a3b8; margin-top:14px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="top"></div>
+    <div class="body">
+      <div class="badges">
+        <span class="badge" style="background:#EE4D2D">Shopee</span>
+        <span class="badge" style="background:#FE2C55">TikTok</span>
+        <span class="badge" style="background:#4B1FA6">Lazada</span>
+      </div>
+      <h1>เข้าสู่ระบบ</h1>
+      <p class="sub">เครื่องคำนวณราคาขาย &amp; กำไร ของร้านคุณ</p>
+
+      <div class="field">
+        <label>อีเมล</label>
+        <input type="email" placeholder="you@email.com" />
+      </div>
+      <div class="field">
+        <label>รหัสผ่าน</label>
+        <input type="password" placeholder="••••••••" />
+      </div>
+      <button class="primary">เข้าสู่ระบบ</button>
+
+      <div class="divider">หรือ</div>
+
+      <button class="google">
+        <svg class="g" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+        เข้าสู่ระบบด้วย Google
+      </button>
+
+      <p class="foot">ยังไม่มีบัญชี? <a href="#">สมัครสมาชิก</a></p>
+      <p class="note">🔒 ข้อมูลอัตราค่าคอมที่คุณตั้ง/ล็อกไว้ จะถูกบันทึกในบัญชีนี้</p>
+    </div>
+  </div>
+</body>
+</html>
